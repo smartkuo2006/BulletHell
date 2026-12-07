@@ -1,0 +1,12 @@
+# Compiled class files
+bin/
+*.class
+
+# Player local save files & leaderboard
+*_data.txt
+leaderboard.txt
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.log
