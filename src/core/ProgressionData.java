@@ -74,16 +74,22 @@ public class ProgressionData {
         new AchievementDef(ACH_GACHA_10,    "星魂召喚師", "累積進行戰機召喚抽卡達 10 次",   500),
         new AchievementDef(ACH_SKINS_4,     "王牌收藏家", "機庫解鎖 4 款以上星魂戰機",      600),
         new AchievementDef(ACH_ENDLESS_30K, "深淵傳說",   "無盡模式單局分數突破 30,000",    600),
-        new AchievementDef(ACH_CLEAR_CH6,   "星穹守護者", "通關最終第六章擊敗虛空主宰",     800)
+        new AchievementDef(ACH_CLEAR_CH6,   "星穹守護者", "通關第二篇章最終第 12 話擊敗主腦", 1000)
     };
 
     public static final String[] BOSS_NAMES = {
-        "軌道防衛核心",
+        "軌道防衛核心・偽裝型",
         "幽影躍遷艦",
         "紫晶稜鏡要塞",
         "赤紅殲星砲艦",
         "虛空神盾王座",
-        "虛空主宰・終焉星核"
+        "解放軍旗艦・偽裝主宰",
+        "高塔追獵者・處刑核",
+        "白銀追獵航母",
+        "審判稜鏡衛士",
+        "神經干擾殲星艦",
+        "審判長旗艦・艾琳",
+        "永恆蒼穹・AETHER"
     };
 
     public static final String[] BOSS_TRAITS = {
@@ -92,6 +98,12 @@ public class ProgressionData {
         "壁面反彈稜鏡彈",
         "紅線預警殲星雷射",
         "再生相位護盾＋反彈彈",
-        "雙殲星雷射＋終焉星核"
+        "雙殲星雷射＋終焉螺旋",
+        "高頻閃現突襲＋星爆彈",
+        "重力黑洞漩渦牽引",
+        "定時十字星爆地雷陣",
+        "縱橫十字殲星雷射網",
+        "雙翼幻影分身＋神盾",
+        "黑洞・地雷・十字雷射全開"
     };
 }

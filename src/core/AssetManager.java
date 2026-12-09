@@ -12,8 +12,8 @@ import java.io.File;
  * - 3 種敵機、僚機與預先縮放的無縫星空背景
  */
 public class AssetManager {
-    public static final int SKIN_COUNT = 8;
-    public static final int BOSS_COUNT = 6;
+    public static final int SKIN_COUNT = 12; // 8 款抽卡 + 4 款劇情專屬解鎖
+    public static final int BOSS_COUNT = 12; // 雙篇章 12 位獨立外觀 Boss
 
     public BufferedImage[] skinSprites = new BufferedImage[SKIN_COUNT];
     public BufferedImage[] skinPreviews = new BufferedImage[SKIN_COUNT];
@@ -39,10 +39,12 @@ public class AssetManager {
 
         String[] bossPaths = {
             "assets/boss.png", "assets/boss2.png", "assets/boss3.png",
-            "assets/boss4.png", "assets/boss5.png", "assets/boss6.png"
+            "assets/boss4.png", "assets/boss5.png", "assets/boss6.png",
+            "assets/boss7.png", "assets/boss8.png", "assets/boss9.png",
+            "assets/boss10.png", "assets/boss11.png", "assets/boss12.png"
         };
         for (int i = 0; i < BOSS_COUNT; i++) {
-            bossSprites[i] = loadTrimmedFit(bossPaths[i], 128, 128);
+            bossSprites[i] = loadTrimmedFit(bossPaths[i], 156, 156);
             if (bossSprites[i] == null) bossSprites[i] = bossSprites[0];
             if (bossSprites[i] != null) bossHitSprites[i] = createWhiteTint(bossSprites[i]);
         }

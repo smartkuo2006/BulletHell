@@ -43,7 +43,6 @@ public class SoundManager {
         preloadSfx("fever.wav", 1, 300);
         preloadSfx("hit.wav", 2, 80);
         preloadSfx("ult.wav", 2, 200);
-        preloadSfx("parry.wav", 3, 40);
         preloadSfx("boss_warn.wav", 1, 300);
         preloadSfx("click.wav", 2, 35);
         preloadSfx("win.wav", 1, 200);
@@ -55,6 +54,7 @@ public class SoundManager {
         preloadSfx("crit.wav", 3, 55);
         preloadSfx("low_hp.wav", 1, 600);
         preloadSfx("shield_break.wav", 2, 150);
+        preloadSfx("horror_sting.wav", 1, 400);
     }
 
     private void preloadSfx(String fileName, int poolSize, long minIntervalMs) {

@@ -32,7 +32,6 @@ public class EnemyBullet {
     public void update(int panelW) {
         x += vx;
         y += vy;
-        // 稜鏡壁面反彈彈幕（Ch 3 / Ch 5 / Ch 6 Boss 專屬機制）
         if (bouncesLeft > 0) {
             if (x < 4) {
                 x = 4;
@@ -52,14 +51,17 @@ public class EnemyBullet {
         Graphics2D g2 = (Graphics2D) g;
         int ix = (int) x;
         int iy = (int) y;
-        g2.setColor(new Color(color.getRed(), color.getGreen(), color.getBlue(), 95));
+        // 敵彈專用高對比危險圓球：暗色外框 + 亮色光環 + 純白核心（與玩家細長半透明雷射 100% 區分！）
+        g2.setColor(new Color(color.getRed(), color.getGreen(), color.getBlue(), 85));
         g2.fillOval(ix - 3, iy - 3, 16, 16);
+        g2.setColor(new Color(15, 0, 20, 210));
+        g2.drawOval(ix - 1, iy - 1, 12, 12);
         g2.setColor(color);
         g2.fillOval(ix, iy, 10, 10);
         g2.setColor(Color.WHITE);
         g2.fillOval(ix + 2, iy + 2, 6, 6);
         if (bouncesLeft > 0) {
-            g2.setColor(new Color(255, 255, 255, 180));
+            g2.setColor(new Color(255, 255, 255, 200));
             g2.drawOval(ix - 2, iy - 2, 14, 14);
         }
     }
